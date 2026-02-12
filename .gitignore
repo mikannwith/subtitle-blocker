@@ -1,0 +1,8 @@
+# mac
+.DS_Store
+
+# windows
+Thumbs.db
+
+# vscode
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Subtitle Blocker",
+  "version": "1.0",
+  "description": "Block subtitles on video pages",
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
